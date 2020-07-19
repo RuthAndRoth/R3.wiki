@@ -1,19 +1,19 @@
-quad loops and well designed loop control
+Quad loops and well designed loop control
     for easier vertex weighting
     for appropriate UV mapping and texturing 
 
-capable of triangulating consistently to import to the game
+Capable of triangulating consistently to import to the game
 
-capable of at least three Levels of Detail (LOD) without distortion
+Capable of at least three Levels of Detail (LOD) without distortion
 
-similar in shape and height to current system avatar
+Similar in shape and height to current system avatar
      easier for designers to convert mesh attachments and animations
  
-morphs and morph targets similar to current system avatar
+Morphs and morph targets similar to current system avatar
 
-eliminate hair mesh
+Eliminate hair mesh
       move brow morphs to Appearance slider > face
 
-eliminate skirt mesh
+Eliminate skirt mesh
       easy to add if anyone really wants it
              
