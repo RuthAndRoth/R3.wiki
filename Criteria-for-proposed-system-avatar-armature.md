@@ -1,3 +1,5 @@
+consider an armature compatible with Unity games
+
 consistent bone naming
       left and right tag after the bone name, e.g. Clavicle_L, Clavicle_R
           so mirroring works consistently in the 3D software and plugins
