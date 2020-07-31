@@ -6,6 +6,8 @@ The system mesh topology is not well suited for animating or morphing, and not u
 
 The armature is not fitted correctly to the mesh to make auto-weighting possible in 3D modeling software. Some bones are redundant, other bones normally found in current armatures need to be added. The bones are not named consistently, rendering many tools in 3D software useless, and vertex weighting highly inefficient. The bones do not have left-right symmetry in all cases, and the bone head and bone tail positions for connected bones don't line up in all cases. The left-right order in the hierarchy is not consistent - left bones are listed first in most cases, except for the legs and feet, where right bones are listed first. The collision volumes, which are used to rig mesh attachments that will respond to the (morph) Appearance sliders, were not originally meant for rigging and should be eliminated, to be replaced by current standards in armature construction. (the so called "Bento" bones, added in 2016, have much better design for the Appearance sliders, and are left-right symmetrical)
 
+Viewer software limits the number of bone vertex groups that can be uploaded with rigged mesh to 110, even though the current count is 159 bones in the LL/OS armature. 
+
 The inworld morphs for the Appearance sliders and inworld default animations should be adjusted so they better match the inworld mesh rigging, so that artists making mesh or prim attachments can get them to work more predictably.
 
 The UV maps for the mesh need to be updated. The seams are too visible, and the UV maps themselves are not up to current standards: they should be symmetrical, so that artists can design diffuse, normal and specular maps more efficiently.
