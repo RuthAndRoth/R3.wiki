@@ -7,7 +7,7 @@
 
 * Anatomically correct to human averages
 
-* A-pose vs current T-pose?
+* A-pose or Star-pose vs current T-pose?
 
 * Bones positioned and sized to make automatic weighting possible
 *         will need a few more bones at shoulder and pelvis, maybe hands
