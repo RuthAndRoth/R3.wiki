@@ -1,0 +1,1 @@
+The current system avatar has only 2 weights per vertex, defined in the llm files by the percentage of the first. (more details later from Mike)
