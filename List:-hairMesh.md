@@ -1,11 +1,12 @@
 hairMesh  lod=0  min_pixel_width=320
 (trim this list a lot)
-Morphs:Bangs_Back_Down
-       Bangs_Back_Up
-       Bangs_Front_Down
-       Bangs_Front_Up
-       Bangs_Part_Middle
-       Bangs_Sides_Down
+Morphs:
+# Bangs_Back_Down
+# Bangs_Back_Up
+# Bangs_Front_Down
+# Bangs_Front_Up
+# Bangs_Part_Middle
+# Bangs_Sides_Down
        Bangs_Sides_Up
        Elongate_Head_Hair
        Hair_Back_Down
