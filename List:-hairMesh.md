@@ -1,33 +1,33 @@
 hairMesh  lod=0  min_pixel_width=320
 (trim this list a lot)
 Morphs:
-# Bangs_Back_Down
-# Bangs_Back_Up
-# Bangs_Front_Down
-# Bangs_Front_Up
-# Bangs_Part_Middle
-# Bangs_Sides_Down
-       Bangs_Sides_Up
-       Elongate_Head_Hair
-       Hair_Back_Down
-       Hair_Back_Up
-       Hair_Big_Back
-       Hair_Big_Fron
-       Hair_Big_Top
-       Hair_Egg_Head
-       Hair_Forehead_Round
-       Hair_Forehead_Slant
-       Hair_Front_Down
-       Hair_Front_Up
-       Hair_Part_Left
-       Hair_Part_Middle
-       Hair_Part_Right
-       Hair_Pigtails_Long
-       Hair_Pigtails_Med
-       Hair_Pigtails_Medlong
-       Hair_Pigtails_Short
-       Hair_Ponytail_Long
-       Hair_Ponytail_Med
+### Bangs_Back_Down
+### Bangs_Back_Up
+Bangs_Front_Down
+Bangs_Front_Up
+Bangs_Part_Middle
+Bangs_Sides_Down
+Bangs_Sides_Up
+Elongate_Head_Hair
+Hair_Back_Down
+Hair_Back_Up
+Hair_Big_Back
+Hair_Big_Fron
+Hair_Big_Top
+Hair_Egg_Head
+Hair_Forehead_Round
+Hair_Forehead_Slant
+Hair_Front_Down
+Hair_Front_Up
+Hair_Part_Left
+Hair_Part_Middle
+Hair_Part_Right
+Hair_Pigtails_Long
+Hair_Pigtails_Med
+Hair_Pigtails_Medlong
+Hair_Pigtails_Short
+Hair_Ponytail_Long
+Hair_Ponytail_Med
        Hair_Ponytail_Short
        Hair_Round_Head
        Hair_Rumpled
