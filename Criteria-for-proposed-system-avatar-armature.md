@@ -1,4 +1,8 @@
-* Consider an armature compatible with Unity games
+For now we're going to use the existing armature, warts and all. 
+
+Later on:
+
+ Consider an armature compatible with Unity games
 
 * Consistent bone naming
 *       left and right tag after the bone name, e.g. Clavicle_L, Clavicle_R
