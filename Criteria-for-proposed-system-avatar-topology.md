@@ -4,18 +4,14 @@ Quad loops and well designed loop control -
 
 Capable of triangulating consistently to import to the game
 
-Capable of at least three Levels of Detail (LOD) without distortion
+Capable of at least up to five LOD, reducing verts without interfering with the UV map islands
 
 Similar in shape and height to current system avatar - 
      easier for designers to convert mesh attachments and animations
  
-Morphs and morph targets similar to current system avatar
+Capable of making morphs similar to what is in the xml files now. 
 
-Eliminate hair mesh - 
-      move brow morphs to Appearance slider > face
+Vertex count for head, upper, lower, eyes, eyelashes, hair, skirt is going to be about 30K
 
-Eliminate skirt mesh - 
-      easy to add if anyone really wants it
 
-Needed: a vertex count budget
-             
+
