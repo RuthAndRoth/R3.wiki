@@ -1,5 +1,7 @@
+The consensus today is that we won't make any changes to the Hair layer. Almost no one uses the current hair layer - most of us alpha it out and use prim, sculpty or mesh wigs. There isn't much chance of building a new default hair that will meet what most want. 
+
 hairMesh  lod=0  min_pixel_width=320
-Morphs (trim this list a lot):
+Morphs 
 * Bangs_Back_Down
 * Bangs_Back_Up
 * Bangs_Front_Down
